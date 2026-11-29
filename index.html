@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Market - Online Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Local<span>Market</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#vendors">Become a Seller</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="cart-btn" onclick="showCart()">
+                🛒 Cart (<span id="cart-count">0</span>)
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Discover Your Local Market</h1>
+            <p>Shop locally. Support small businesses. Grow together.</p>
+            <a href="#products" class="main-btn">Explore Products</a>
+        </div>
+    </section>
+
+    <!-- Search -->
+    <section class="search-section">
+        <input type="text" id="searchInput"
+        placeholder="Search products or shops..."
+        oninput="searchProducts()">
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <h2>Shop By Category</h2>
+
+        <div class="category-list">
+            <button onclick="filterCategory('All')">All</button>
+            <button onclick="filterCategory('Grocery')">Grocery</button>
+            <button onclick="filterCategory('Clothing')">Clothing</button>
+            <button onclick="filterCategory('Electronics')">Electronics</button>
+            <button onclick="filterCategory('Food')">Food</button>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section class="products" id="products">
+        <h2>Popular Products</h2>
+        <div class="product-grid" id="product-container"></div>
+    </section>
+
+    <!-- Shopping Cart -->
+    <section class="cart-section" id="cart-section">
+        <h2>Your Shopping Cart</h2>
+        <div id="cart-items"></div>
+        <h3 id="cart-total">Total: ₹0</h3>
+        <button class="main-btn" onclick="checkout()">Checkout</button>
+        <button class="close-btn" onclick="closeCart()">Close</button>
+    </section>
+
+    <!-- Vendor Section -->
+    <section class="vendor" id="vendors">
+        <h2>Are You a Local Vendor?</h2>
+        <p>Register your business and start selling your products online.</p>
+
+        <form id="vendorForm">
+            <input type="text" id="vendorName"
+            placeholder="Your Name" required>
+
+            <input type="text" id="shopName"
+            placeholder="Shop Name" required>
+
+            <input type="email" id="vendorEmail"
+            placeholder="Email Address" required>
+
+            <button type="submit" class="main-btn">
+                Register as Vendor
+            </button>
+        </form>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: support@localmarket.com</p>
+        <p>Supporting local businesses, one purchase at a time.</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 LocalMarket. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
